@@ -1,0 +1,28 @@
+{
+    "Products":[{
+       "id": 1,
+       "name":"Iphone",
+       "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-storage-select-202509-lavender?wid=5120&hei=2880&fmt=webp&qlt=90&.v=cVgyTFRHeEI2NnFsOEV6aTB4OG83NFVVTEF4WTZKMHBlZ3U4MnlNZ3c1bnc4bDh0UGRxS01IRnFtemFqWkZvUE9UVDVQbVhkcDIxQlRzeDZXVVpQSzYyL0ZSTzZrMWlpUU5CQlpuNHNUZzhlajhISkY5elJWVnpwRVp4UkxFTEk&traceId=1",
+       "price": 120000
+    },{
+        "id": 2,
+       "name":"Shirt",
+       "img":"https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTCRp6rXXFOmzlpsCYeeyTPHiUMssAEwo5R72daFkhjKBXqFRO5y1HWWQRX0BgRwU6y54kjeufznCpe-8K-WbyPPnQzUapocMua8zcNHQ2H5wTo_sC4PMhwEL3_gQUzNO88lNrn8VI&usqp=CAc",
+       "price": 1200
+    },{
+        "id": 3,
+       "name":"Washing machine",
+       "img": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSoINQZY_jYCA_LqUkTo49EK21oOrEn66cIGHNPuyuKiP_992Y0FyM3tNP1WbRjh8WmwmANIJe1uJN20NhbQEt0YRGpKAmt7PV-9CrotPiUHk4TyJkhDul6cJHFuVsMRb9YXIz43WM&usqp=CAc",
+       "price": 12000
+    },{
+        "id": 4,
+       "name":"Perfume",
+       "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1c5_RnzDT9EWlTqp8kjT48GgHffJbeosK2A&s",
+       "price": 1600
+    },{
+        "id": 5,
+       "name":"Jeans",
+       "img": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcR5f26NI8vRMfF0O9duPjpSFLKSfvRSD7MrBxWJS2LrS6D10IXH2iKJbQFV15ZjJo9f4so1z1WInKaTuX6b3pAu6RQ8TvZHq3sfBrMZa4x3IA0-v5Mz&usqp=CAc",
+       "price": 1400
+    }]
+}
